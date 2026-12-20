@@ -1,0 +1,8 @@
+SpeechRecognition
+pyttsx3
+PyAudio
+pywhatkit
+wikipedia
+pyjokes
+google-generativeai
+python-dotenv
